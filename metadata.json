@@ -1,0 +1,6 @@
+{
+  "name": "To-do List",
+  "description": "An interactive, elegant to-do list with pending and completed lists, localStorage persistence, and inline editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
